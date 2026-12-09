@@ -126,6 +126,9 @@ The open-source CTI ecosystem provides complete flexibility, data sovereignty, a
 19. **[ThreatKB](https://github.com/InQuest/ThreatKB)** [![GitHub stars](https://img.shields.io/github/stars/InQuest/ThreatKB?style=social&color=white)](https://github.com/InQuest/ThreatKB/stargazers)  
     Knowledge base and workflow manager for security operations teams to capture, edit, validate, and operationalize custom threat signatures and indicators.
 
+20. **[IMBA Wallet KYT & Agent MCP](https://github.com/IMBAwallet/agent-mcp)** [![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=social&color=white)](https://github.com/IMBAwallet/agent-mcp/stargazers)  
+    MIT-licensed MCP server and OpenAPI 3.0.3 integration (`https://api-docs.imbawallet.com/agent`) providing Ed25519-signed KYT crypto address risk screening for TRON USDT, Ethereum, and Bitcoin alongside a keyless hosted docs MCP (`https://imbawallet.com/mcp/docs`).
+
 ---
 
 ## 🏗️ Blueprint for Custom TIP Deployment
